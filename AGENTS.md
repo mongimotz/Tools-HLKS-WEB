@@ -7,6 +7,12 @@ End every task with a short summary covering these three things:
 
 Don't ask to commit or push for me.
 
+## Working rules (owner)
+
+- Work lean and mostly autonomously: one short task list per request, no stop points or go-ahead questions between phases. Ask only about decisions that are the owner's (merging, deleting, money, external posting).
+- Test minimally: the existing suite and a quick look. Write new tests only where something is risky (data loss, keys or secrets).
+- After a piece of work: test, commit (`schema: …` for the schema app) and push directly to `main`. No pull requests, no feature branches. A push deploys hlks.org.
+
 ## Project conventions
 
 - **Language:** code, identifiers, comments, file and folder names in English. Everything the user sees (UI, PDF, error messages, `README.md`, `docs/*-method.md`) in German (Swiss spelling, no ß). Agent/developer docs (`AGENTS.md`, `docs/DESIGN.md`) in English.

@@ -2,6 +2,8 @@
 
 Short guide for AI agents that edit `.schema` files or this app. User-facing text is German (Swiss spelling, no ß); code and these docs are English.
 
+Read [HANDOFF.md](HANDOFF.md) first in a new session: it holds the status, open points and the owner's to-dos.
+
 ## Working on a `.schema` file
 
 1. Prefer the CLI over hand edits: `npm run cli -- ops plan.schema ops.json` (atomic, validated, laid out).
