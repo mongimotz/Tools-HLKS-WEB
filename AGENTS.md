@@ -152,6 +152,7 @@ The optional Python helpers have their own prerequisites.
 - `node scripts/build-symbol-library.mjs` – rebuild the PDF-Editor's symbol library PDFs from `tools/pdf-editor/symbols/*.svg` (commit the result; `npm test` fails when they are out of date)
 - Real plans for local tests go into `tests/fixtures/pdf-to-dxf/real/` (git-ignored); `npm test` converts every PDF there.
 - Full PDF → DXF CLI options and test procedures: [tools/pdf-to-dxf/AGENTS.md](tools/pdf-to-dxf/AGENTS.md#development-helpers).
+- Visual checks: headless Edge screenshots came out empty on the owner's Windows PC. Use a browser pane, or rasterise PDFs with PyMuPDF.
 
 ## Tool inventory (owner decision, 2026-10-13)
 
