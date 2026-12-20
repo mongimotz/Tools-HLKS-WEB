@@ -1,10 +1,10 @@
 # PDF → DXF: progress
 
-Branch `feature/pdf-to-dxf`, worktree `../Tools-HLKS-pdf-to-dxf` (see DECISIONS.md D0). Plan: `PLAN-pdf2dxf.md` (owner, 2026-10-12).
+Built on branch `feature/pdf-to-dxf` in a separate worktree (see DECISIONS.md D0). Released to `main` on 2026-10-13; branch and worktree were removed on 2026-12-20. Plan: `PLAN-pdf2dxf.md` (owner, 2026-10-12).
 
 ## Restart notes
 
-- Work only in the worktree. Never switch branches or stash in the main working tree (the silencer agent works there).
+- The tool is on `main`. Work in the normal `Tools-HLKS` checkout.
 - Dev server: `node scripts/serve.mjs 8081`.
 - Corpus: `node scripts/make-pdf-to-dxf-fixtures.mjs` (only when the corpus changes).
 
