@@ -77,6 +77,7 @@ async function main(id) {
   await writeFile(TOKENS, applyToTokens(css, id, p));
   await writeFile(FAVICON, applyToFavicon(await readFile(FAVICON, 'utf8'), p));
   console.log(`palette: ${id} (${p.name}) written to tokens.css and favicon.svg`);
+  console.log('run python scripts/build-favicons.py to update favicon.ico and apple-touch-icon.png');
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {

@@ -139,6 +139,7 @@ The optional Python helpers have their own prerequisites.
 - `npm test` – all tests (calculation, envelope, PDF save/open/resave round trip, reference PDFs in `tests/fixtures/`)
 - `node scripts/palette.mjs [dragon|wave]` – switch the colour palette site-wide (tokens.css block + favicon); without an argument it shows the active one. Owner decision, not a user setting
 - `npm run fixtures` – write reference PDFs for the current calculation version (cases per tool in `scripts/make-fixtures.mjs`)
+- `python scripts/build-favicons.py` – raster favicons for Safari (`assets/favicon.ico`, `assets/apple-touch-icon.png`) from `assets/favicon.svg`; rerun after a palette switch (needs PyMuPDF + Pillow)
 - `python scripts/build-fonts.py` – rebuild font subsets from `assets/fonts/source/` (needs fonttools + brotli; output is byte-different each run, only commit when the subset really changes)
 - `node scripts/serve.mjs 8080 --base Tools-HLKS-WEB` – dev server at http://localhost:8080/Tools-HLKS-WEB/; checks relative paths under a sub-path like GitHub Pages
 - `node scripts/pdf-to-dxf.mjs plan.pdf --out dir [--preset nova|geometry|compat] [--scan] [--json]` – convert with the tool's code, prints statistics
